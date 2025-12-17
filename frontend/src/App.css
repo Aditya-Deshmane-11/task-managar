@@ -1,0 +1,262 @@
+/* ===== Global Reset ===== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 40px;
+}
+
+/* ===== Header ===== */
+.header {
+  width: 100%;
+  max-width: 420px;
+  margin-bottom: 16px;
+  padding: 14px 20px;
+  background: #4f46e5;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #fff;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.header h2 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.header-links button {
+  margin-left: 8px;
+  padding: 6px 12px;
+  background: #6366f1;
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.header-links button:hover {
+  background: #4f46e5;
+}
+
+/* ===== Reward & Streak ===== */
+.reward-container {
+  max-width: 420px;
+  margin: 0 auto 12px;
+  padding: 10px 16px;
+  background: #f0f4ff;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.reward-container div {
+  margin: 2px 0;
+  font-weight: 600;
+  color: #1e40af;
+}
+
+/* ===== Main Card ===== */
+.container {
+  width: 100%;
+  max-width: 420px;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ===== Title ===== */
+h1 {
+  margin-bottom: 20px;
+  text-align: center;
+  font-size: 28px;
+  font-weight: 700;
+  color: #111827;
+}
+
+/* ===== Input Section ===== */
+form {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 18px;
+  flex-wrap: wrap;
+}
+
+form input[type="text"],
+form input[type="datetime-local"] {
+  padding: 10px 12px;
+  font-size: 14px;
+  border-radius: 10px;
+  border: 1.5px solid #e5e7eb;
+  outline: none;
+  flex: 1;
+  min-width: 120px;
+}
+
+form input:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.15);
+}
+
+/* ===== Add Button ===== */
+form button {
+  padding: 10px 16px;
+  border-radius: 10px;
+  font-weight: 600;
+  background: linear-gradient(135deg, #6366f1, #4f46e5);
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+form button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 20px rgba(79, 70, 229, 0.35);
+}
+
+form button:active {
+  transform: scale(0.98);
+}
+
+/* ===== Progress Bar ===== */
+.progress-container {
+  margin-bottom: 20px;
+}
+
+.progress-bg {
+  width: 100%;
+  height: 12px;
+  background: #e5e7eb;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #22c55e, #16a34a);
+  transition: width 0.3s ease;
+}
+
+.progress-text {
+  text-align: right;
+  font-size: 12px;
+  color: #6b7280;
+  margin-top: 6px;
+}
+
+/* ===== Task List ===== */
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 10px;
+  border-radius: 10px;
+  transition: background 0.25s ease;
+  background: #f9fafb;
+  margin-bottom: 8px;
+}
+
+li:hover {
+  background: #f3f4f6;
+}
+
+/* ===== Task Left ===== */
+.task-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: #4f46e5;
+  cursor: pointer;
+}
+
+.task-title {
+  font-size: 15px;
+  color: #111827;
+}
+
+.task-title.completed {
+  text-decoration: line-through;
+  color: #9ca3af;
+}
+
+/* ===== Delete Button ===== */
+.delete-btn {
+  background: none;
+  color: #ef4444;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.delete-btn:hover {
+  color: #dc2626;
+}
+
+/* ===== Countdown ===== */
+.countdown {
+  font-size: 12px;
+  font-weight: 600;
+  color: #4f46e5;
+  margin-left: 8px;
+}
+
+.countdown.over {
+  color: #dc2626;
+}
+
+/* ===== Completed Task Style Inline ===== */
+.completed-task-inline {
+  color: #9ca3af;
+  font-style: italic;
+}
+
+/* ===== Rewards Popup Style (Optional) ===== */
+.reward-popup {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: #22c55e;
+  color: #fff;
+  padding: 12px 16px;
+  border-radius: 10px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+  animation: popupFade 0.5s ease forwards;
+}
+
+@keyframes popupFade {
+  0% { opacity: 0; transform: translateY(-10px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
